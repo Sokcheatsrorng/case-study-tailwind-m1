@@ -1,0 +1,26 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Konkhmer+Sleokchher&family=Suwannaphum:wght@100;300;400;700;900&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme{
+
+    --font-suwannaphum: "Suwannaphum", serif;
+
+    /* general color */
+    --color-primary: #0D5529;
+    --color-secondary: #ffc600;
+    --color-accent: #E5DBB7;
+
+    /* text-color */
+    --text-primary: #0D5529;
+    --text-secondary: #ffc600;
+    --text-accent: #E5DBB7;
+
+     /* bg-color */
+    --bg-primary: #f5f5f5;
+    --bg-primary-color: #0D5529; 
+    --bg-secondary: #ffffff;
+}
